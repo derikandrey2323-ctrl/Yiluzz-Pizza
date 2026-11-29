@@ -119,60 +119,41 @@ function mostrarProductos() {
     contenedor.innerHTML = "";
 
     filtrados.forEach(producto => {
-    const tarjeta = document.createElement("article");
-    tarjeta.className = "product-card";
+        const tarjeta = document.createElement("article");
+        tarjeta.className = "product-card";
 
-    tarjeta.innerHTML = `
-        <img class="product-image"
-         src="${producto.imagen}"
-         alt="${producto.nombre}"
-         loading="lazy">
+        tarjeta.innerHTML = `
+            <img class="product-image"
+                src="${producto.imagen}"
+                alt="${producto.nombre}"
+                loading="lazy">
 
-    <div class="product-info">
-        <h3>${producto.nombre}</h3>
+            <div class="product-info">
+                <h3>${producto.nombre}</h3>
 
-        ${producto.descripcion ? `
-            <p class="product-description">
-                ${producto.descripcion}
-            </p>
-        ` : ""}
+                ${producto.descripcion ? `
+                    <p class="product-description">
+                        ${producto.descripcion}
+                    </p>
+                ` : ""}
 
-        <p class="product-price">
-    ${formatoPrecio(producto.precio)}
-</p>
+                <p class="product-price">
+                    ${formatoPrecio(producto.precio)}
+                </p>
 
-${["Hamburguesas", "Perros calientes", "Salchipapas"].includes(producto.categoria) ? `
-    <p class="product-price">
-        Para llevar: ${formatoPrecio(producto.precio + 1000)}
-    </p>
-` : ""}
+                ${["Hamburguesas", "Perros calientes", "Salchipapas"].includes(producto.categoria) ? `
+                    <p class="product-price">
+                        Para llevar: ${formatoPrecio(producto.precio + 1000)}
+                    </p>
+                ` : ""}
+            </div>
+        `;
 
-    contenedor.appendChild(tarjeta);
-});
+        contenedor.appendChild(tarjeta);
+    });
 
     mensajeVacio.hidden = filtrados.length > 0;
 
     contador.textContent =
         filtrados.length + (filtrados.length === 1 ? " producto" : " productos");
 }
-
-// FILTRAR POR CATEGORÍA
-botones.forEach(boton => {
-    boton.addEventListener("click", () => {
-        botones.forEach(item => item.classList.remove("active"));
-
-        boton.classList.add("active");
-        categoriaActual = boton.dataset.category;
-
-        mostrarProductos();
-    });
-});
-
-// BUSCADOR
-buscador.addEventListener("input", mostrarProductos);
-
-// AÑO DEL PIE DE PÁGINA
-anio.textContent = new Date().getFullYear();
-
-// MOSTRAR TODO AL ABRIR LA PÁGINA
-mostrarProductos()}
