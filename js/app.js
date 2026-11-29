@@ -138,10 +138,14 @@ function mostrarProductos() {
         ` : ""}
 
         <p class="product-price">
-            ${formatoPrecio(producto.precio)}
-        </p>
-    </div>
-    `;
+    ${formatoPrecio(producto.precio)}
+</p>
+
+${["Hamburguesas", "Perros calientes", "Salchipapas"].includes(producto.categoria) ? `
+    <p class="product-price">
+        Para llevar: ${formatoPrecio(producto.precio + 1000)}
+    </p>
+` : ""}
 
     contenedor.appendChild(tarjeta);
 });
