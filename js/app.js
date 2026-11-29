@@ -13,20 +13,20 @@ const productos = [
     { nombre: "Costillas", categoria: "Pizzas", precio: 10000, imagen: "pizzas/costillas.jpg", descripcion: "Jamón, Queso, Costillitas." },
 
     // HAMBURGUESAS
-    { nombre: "Hamburguesa sencilla", categoria: "Hamburguesas", precio: 11000, imagen: "hamburguesas/sencilla.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Carne, Queso, Jamón, Queso, Papa fosforito." },
-    { nombre: "Hamburguesa con papas", categoria: "Hamburguesas", precio: 13000, imagen: "hamburguesas/con-papas.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Carne, Queso, Jamón, Queso, Papa fosforito, Porción de papas." },
-    { nombre: "Hamburguesa doble carne", categoria: "Hamburguesas", precio: 14000, imagen: "hamburguesas/doble-carne.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Dos carnes, Queso, Jamón, Queso, Papa fosforito." },
-    { nombre: "Hamburguesa doble carne con papas", categoria: "Hamburguesas", precio: 16000, imagen: "hamburguesas/doble-carne-papas.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Dos carnes, Queso, Jamón, Queso, Papa fosforito, Porción de papas." },
-    { nombre: "Hamburguesa de la casa", categoria: "Hamburguesas", precio: 15000, imagen: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" },
-    { nombre: "Hamburguesa de la casa con papas", categoria: "Hamburguesas", precio: 17000, imagen: "https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" },
+    { nombre: "Hamburguesa sencilla", categoria: "Hamburguesas", precio: 11000, imagen: "hamburguesas/sencilla.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Carne, Queso, Jamón, Papa fosforito." },
+    { nombre: "Hamburguesa con papas", categoria: "Hamburguesas", precio: 13000, imagen: "hamburguesas/con-papas.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Carne, Queso, Jamón, Papa fosforito, Porción de papas." },
+    { nombre: "Hamburguesa doble carne", categoria: "Hamburguesas", precio: 14000, imagen: "hamburguesas/doble-carne.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Dos carnes, Queso, Jamón, , Papa fosforito." },
+    { nombre: "Hamburguesa doble carne con papas", categoria: "Hamburguesas", precio: 16000, imagen: "hamburguesas/doble-carne-papas.jpg", descripcion: "Pan, Lechuga, Cebolla, Tomate, Dos carnes, Queso, Jamón, Papa fosforito, Porción de papas." },
+    { nombre: "Hamburguesa de la casa", categoria: "Hamburguesas", precio: 15000, imagen: "hamburguesas/casa.jpg", descripcion: "Pan, Lechuga, Carne, Queso, Jamón, Papa fosforito, Huevo, Salsa de la casa." },
+    { nombre: "Hamburguesa de la casa con papas", categoria: "Hamburguesas", precio: 17000, imagen: "hamburguesas/casaconpapas.jpg", descripcion: "Pan, Lechuga, Carne, Queso, Jamón, Papa fosforito, Huevo, Salsa de la casa, Porción de papas." },
 
     // PERROS CALIENTES
     { nombre: "Perro sencillo", categoria: "Perros calientes", precio: 11000, imagen: "perros/perro-sencillo.jpg", descripcion: "Pan, Salchicha, Papa fosforito, Queso." },
     { nombre: "Perro con papas", categoria: "Perros calientes", precio: 13000, imagen: "perros/perro-con-papas.jpg", descripcion: "Pan, Salchicha, Papa fosforito, Queso, Porción de papas." },
 
     // SALCHIPAPAS Y PEPITOS
-    { nombre: "Salchipapa", categoria: "Salchipapas", precio: 15000, imagen: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" },
-    { nombre: "Pepito", categoria: "Pepitos", precio: 15000, imagen: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" },
+    { nombre: "Salchipapa", categoria: "Salchipapas", precio: 15000, imagen: "salchipapa/salchipapa.jpg", descripcion: "Papa francesa, Lechuga, Salchicha, Papa fosforito, Salsa de la casa. " },
+    { nombre: "Pepito", categoria: "Pepitos", precio: 15000, imagen: "pepitos/pepito.jpg", descripcion: "Pan, Carne, Pollo, Papa fosforito, Lechuga, Tomate, Jamón, Queso, Salsa de la casa" },
 
     // BEBIDAS PERSONALES
     
