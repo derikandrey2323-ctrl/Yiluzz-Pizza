@@ -175,4 +175,4 @@ buscador.addEventListener("input", mostrarProductos);
 anio.textContent = new Date().getFullYear();
 
 // MOSTRAR TODO AL ABRIR LA PÁGINA
-mostrarProductos()
+mostrarProductos()}
